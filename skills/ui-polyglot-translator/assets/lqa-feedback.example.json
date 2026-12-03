@@ -1,0 +1,34 @@
+[
+  {
+    "source": "Delete cluster",
+    "locale": "zh-CN",
+    "approved": "删除集群",
+    "rejected": "移除集群",
+    "action": "glossary",
+    "note": "Destructive action wording should stay explicit."
+  },
+  {
+    "source": "Enable logs",
+    "locale": "ja",
+    "approved": "ログを有効にする",
+    "rejected": "ログを開く",
+    "action": "banned",
+    "note": "Avoid casual verb choice for a settings toggle."
+  },
+  {
+    "source": "Retry",
+    "locale": "fr",
+    "approved": "Reessayer",
+    "rejected": "Essayer encore",
+    "action": "glossary",
+    "note": "Keep the compact button label."
+  },
+  {
+    "source": "Access Key",
+    "locale": "ar",
+    "approved": "مفتاح الوصول",
+    "rejected": "رمز الدخول",
+    "action": "banned",
+    "note": "Use the credential term, not a generic code label."
+  }
+]

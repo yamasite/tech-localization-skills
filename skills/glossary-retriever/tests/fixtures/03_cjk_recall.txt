@@ -1,0 +1,9 @@
+# Mixed Chinese / English prompt-agent-engineering text. Tests CJK +
+# multi-word title-case recall. Should yield Intent Recognition,
+# Tool Set, Function Calling, 意图识别, 工作空间, 指令遵循 etc.
+PRD：Agent 工作空间（Workspace）的意图识别（Intent Recognition）模块。
+我们使用 Function Calling、Tool Calling、ReAct、Tree of Thoughts (ToT)
+来路由用户请求；System Prompt 与 Guardrails 控制 LLM 行为。
+
+测评：AIME、IL（指令遵循 Instruction Loss），与 API / PRD 内部基线对比。
+评估流程：Workspace、Skill 选择、Tool Set 召回、Intent Recognition 准确率。

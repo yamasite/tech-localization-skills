@@ -1,0 +1,52 @@
+{
+  "issues": [
+    {
+      "id": "3bb99698",
+      "tag": "TERM_INCONSISTENT",
+      "line": 1,
+      "sentence": "创建作业后，可在 Job 列表中查看该任务。",
+      "reason": "检测到术语别名“作业”，建议统一为术语表推荐写法“任务”。",
+      "suggestion": "将“作业”统一替换为“任务”，并检查全文是否还有同类写法。"
+    },
+    {
+      "id": "b84cee46",
+      "tag": "TERM_INCONSISTENT",
+      "line": 1,
+      "sentence": "创建作业后，可在 Job 列表中查看该任务。",
+      "reason": "检测到术语别名“Job”，建议统一为术语表推荐写法“任务”。",
+      "suggestion": "将“Job”统一替换为“任务”，并检查全文是否还有同类写法。"
+    },
+    {
+      "id": "8459a60f",
+      "tag": "TERM_INCONSISTENT",
+      "line": 2,
+      "sentence": "请登录管理台，在 Console 中完成配置。",
+      "reason": "检测到术语别名“Console”，建议统一为术语表推荐写法“控制台”。",
+      "suggestion": "将“Console”统一替换为“控制台”，并检查全文是否还有同类写法。"
+    },
+    {
+      "id": "dbfbbfcf",
+      "tag": "TERM_INCONSISTENT",
+      "line": 2,
+      "sentence": "请登录管理台，在 Console 中完成配置。",
+      "reason": "检测到术语别名“管理台”，建议统一为术语表推荐写法“控制台”。",
+      "suggestion": "将“管理台”统一替换为“控制台”，并检查全文是否还有同类写法。"
+    },
+    {
+      "id": "08abbeae",
+      "tag": "TERM_INCONSISTENT",
+      "line": 0,
+      "sentence": "任务 / 作业 / Job",
+      "reason": "检测到术语可能混用：任务 / 作业 / Job",
+      "suggestion": "建议在全文统一为一个中文术语（必要时首次出现加括注）。"
+    },
+    {
+      "id": "b4050cce",
+      "tag": "TERM_INCONSISTENT",
+      "line": 0,
+      "sentence": "Console / 管理台",
+      "reason": "检测到术语可能混用：Console / 管理台",
+      "suggestion": "建议在全文统一为一个中文术语（必要时首次出现加括注）。"
+    }
+  ]
+}

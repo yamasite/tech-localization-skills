@@ -1,0 +1,10 @@
+# Real blockchain/DeFi prose where IL appears as the standalone term
+# "impermanent loss". Word-boundary matcher must still pick up IL here,
+# and blockchain-web3 should win.
+DeFi liquidity providers face impermanent loss (IL) when token prices
+diverge. ETH-USDC pools on Uniswap V3 use concentrated liquidity, while
+zk-SNARK rollups like zkSync and Starknet reduce gas via proofs. AMM
+math (CFMM) governs swap pricing. TVL on lending protocols (Aave,
+Compound) tracks collateral health. ERC-20 tokens dominate, but
+ERC-4337 account abstraction is gaining ground. Validators stake to
+secure PoS chains.

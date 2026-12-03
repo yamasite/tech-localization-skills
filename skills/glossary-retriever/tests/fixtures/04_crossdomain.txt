@@ -1,0 +1,8 @@
+# Cross-domain text where "container" and "stream" must NOT bleed into
+# multimedia just because the strings appear inside k8s prose. Tests
+# that anti-signals and word-boundary matcher cooperate; devops-infra
+# should beat multimedia.
+Our Kubernetes deployment runs a sidecar container for log streaming.
+Each Pod uses a StatefulSet with PersistentVolumeClaim. Helm charts
+manage releases; ArgoCD reconciles GitOps state. Ingress routes via
+Istio's Envoy proxy. Horizontal Pod Autoscaler scales replicas.

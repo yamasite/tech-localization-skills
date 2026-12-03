@@ -1,0 +1,53 @@
+# Strong signals
+- Ethereum, ETH, Bitcoin, BTC, Solana, SOL, Cosmos, ATOM, Polkadot, DOT
+- Arbitrum, Optimism, Base, zkSync, Starknet, Polygon, Avalanche, BNB Chain, Sui, Aptos
+- EVM, Solidity, Vyper, Move, Rust smart contract, ink!
+- L1, L2, layer one, layer two, sidechain, state channel, plasma, validium
+- rollup, optimistic rollup, ZK rollup, zk-rollup, sovereign rollup, modular blockchain
+- fraud proof, validity proof, zero-knowledge proof, ZKP, zk-SNARK, zk-STARK, Plonk, Groth16, Halo2, Nova
+- Merkle tree, Merkle Patricia Trie, MPT, Verkle tree
+- consensus, PoW, PoS, DPoS, proof of work, proof of stake, delegated proof of stake
+- BFT, Byzantine Fault Tolerance, PBFT, Tendermint, HotStuff, Casper FFG, Gasper
+- validator, slashing, staking, liquid staking, LST, LRT, restaking, EigenLayer
+- finality, epoch, slot, fork choice, LMD-GHOST, single slot finality
+- MEV, maximal extractable value, miner extractable value, flashbots, searcher, builder, proposer
+- mempool, tx pool, nonce, transaction, tx, block, block height, block time
+- gas, gwei, wei, base fee, priority fee, EIP-1559, EIP-4844, blob, danksharding, proto-danksharding
+- ERC-20, ERC-721, ERC-1155, ERC-4337, ERC-4626, ERC-2981
+- account abstraction, AA, smart wallet, smart account, bundler, paymaster, entry point
+- seed phrase, mnemonic, BIP-39, HD wallet, BIP-32, BIP-44
+- private key, public key, address, ECDSA, secp256k1, BLS signature, Schnorr
+- AMM, automated market maker, LP, liquidity pool, Uniswap, Curve, Balancer
+- impermanent loss, IL, TVL, total value locked, yield farming, liquidity mining
+- lending protocol, collateral, over-collateralization, liquidation, health factor
+- Aave, Compound, MakerDAO, DAI, Lido
+- oracle, Chainlink, Pyth, push oracle, pull oracle
+- NFT, SBT, soulbound token, ERC-721, ERC-1155
+- bridge, cross-chain bridge, lock-and-mint, burn-and-mint, wrapped token, wBTC, stETH
+- stablecoin, USDT, USDC, DAI, FRAX, LUSD, algorithmic stablecoin
+- DAO, decentralized autonomous organization, governance token, quorum, proposal
+
+# Weak signals
+- chain, block, transaction, tx, wallet, token, address, signature, hash
+- smart contract, contract, deployment, proxy, upgradeable
+- fork, hard fork, soft fork, finality, consensus
+- node, full node, light client, archival node, pruned node
+- decentralization, permissionless, trustless, censorship resistance
+- on-chain, off-chain, rollup, bridge, relayer, sequencer, prover
+
+# Anti-signals
+- chain（锁链 / LangChain prompt-agent-engineering）
+- block（HTML 块 / 内存块 / 阻塞）
+- fork（进程 fork / 叉子 / Git fork）
+- node（K8s 节点 devops-infra / DOM 节点 frontend-web）
+- transaction（数据库事务 databases / 支付交易 fintech-payments）
+- PoS（Point of Sale 销售终端 fintech-payments）
+- gas（燃气 / 汽油）
+- mint（薄荷 / 造币厂一般）
+- oracle（Oracle 数据库 databases）
+- bridge（网桥 networking / 桥接模式）
+- token（OAuth token security-identity / LLM token data-ai）
+- wallet（Apple Pay 钱包 / 实体钱包）
+- nonce（HTTP nonce CSP / 通用防重放）
+- base（一般"基础"）
+- proof（数学证明 / 样本 proof）

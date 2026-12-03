@@ -1,0 +1,12 @@
+# Web3 prose using BUIDL/HODL/UTIL/RAIL — none of the strings is a real
+# blockchain-web3 keyword on its own. The legacy substring matcher would
+# mis-fire on the impermanent-loss acronym inside BUIDL/HODL/UTIL/RAIL.
+# Word-boundary matcher must return blockchain-web3 score = 0 here and
+# prefer prompt-agent-engineering.
+This Agent Workspace PRD describes the Tool Set capability and the Intent
+Recognition module. The system uses Function Calling, ReAct, Tree of
+Thoughts and a System Prompt with Guardrails.
+
+We evaluate via API benchmarks. Random unrelated trivia: people sometimes
+joke about HODL, BUIDL, UTIL libraries, and RAIL performance budgets — none
+of these are relevant to this PRD.

@@ -1,0 +1,142 @@
+{
+  "languages": [
+    "zh-CN",
+    "zh-TW",
+    "en",
+    "ja",
+    "ko",
+    "id",
+    "fr",
+    "de",
+    "es",
+    "ar"
+  ],
+  "examples": [
+    {
+      "key": "common.save_button",
+      "control_type": "button",
+      "source": "Save",
+      "translations": {
+        "zh-CN": "保存",
+        "zh-TW": "儲存",
+        "en": "Save",
+        "ja": "保存",
+        "ko": "저장",
+        "id": "Simpan",
+        "fr": "Enregistrer",
+        "de": "Speichern",
+        "es": "Guardar",
+        "ar": "حفظ"
+      },
+      "note": "Primary action button. Keep it short."
+    },
+    {
+      "key": "common.cancel_button",
+      "control_type": "button",
+      "source": "Cancel",
+      "translations": {
+        "zh-CN": "取消",
+        "zh-TW": "取消",
+        "en": "Cancel",
+        "ja": "キャンセル",
+        "ko": "취소",
+        "id": "Batal",
+        "fr": "Annuler",
+        "de": "Abbrechen",
+        "es": "Cancelar",
+        "ar": "إلغاء"
+      },
+      "note": "Secondary action button."
+    },
+    {
+      "key": "cluster.delete_button",
+      "control_type": "button",
+      "source": "Delete cluster",
+      "translations": {
+        "zh-CN": "删除集群",
+        "zh-TW": "刪除叢集",
+        "en": "Delete cluster",
+        "ja": "クラスターを削除",
+        "ko": "클러스터 삭제",
+        "id": "Hapus klaster",
+        "fr": "Supprimer le cluster",
+        "de": "Cluster loschen",
+        "es": "Eliminar clúster",
+        "ar": "حذف العنقود"
+      },
+      "note": "Destructive action. Keep the risk explicit."
+    },
+    {
+      "key": "logs.enable_toggle",
+      "control_type": "menu_item",
+      "source": "Enable logs",
+      "translations": {
+        "zh-CN": "启用日志",
+        "zh-TW": "啟用日誌",
+        "en": "Enable logs",
+        "ja": "ログを有効にする",
+        "ko": "로그 사용",
+        "id": "Aktifkan log",
+        "fr": "Activer les journaux",
+        "de": "Protokolle aktivieren",
+        "es": "Activar registros",
+        "ar": "تمكين السجلات"
+      },
+      "note": "Settings action. Avoid casual wording like open/turn on if product tone requires precision."
+    },
+    {
+      "key": "profile.greeting",
+      "control_type": "helper_text",
+      "source": "Hello, {name}",
+      "translations": {
+        "zh-CN": "你好，{name}",
+        "zh-TW": "你好，{name}",
+        "en": "Hello, {name}",
+        "ja": "{name}さん、こんにちは",
+        "ko": "{name}님, 안녕하세요",
+        "id": "Halo, {name}",
+        "fr": "Bonjour, {name}",
+        "de": "Hallo, {name}",
+        "es": "Hola, {name}",
+        "ar": "مرحبًا، {name}"
+      },
+      "note": "Placeholder must remain unchanged."
+    },
+    {
+      "key": "search.input_placeholder",
+      "control_type": "helper_text",
+      "source": "Search by name or ID",
+      "translations": {
+        "zh-CN": "按名称或 ID 搜索",
+        "zh-TW": "依名稱或 ID 搜尋",
+        "en": "Search by name or ID",
+        "ja": "名前または ID で検索",
+        "ko": "이름 또는 ID로 검색",
+        "id": "Cari berdasarkan nama atau ID",
+        "fr": "Rechercher par nom ou ID",
+        "de": "Nach Name oder ID suchen",
+        "es": "Buscar por nombre o ID",
+        "ar": "البحث بالاسم أو المعرّف"
+      },
+      "note": "Input hint. Can be slightly longer than a button label."
+    },
+    {
+      "key": "billing.retry_banner",
+      "control_type": "helper_text",
+      "source": "Payment failed. Retry in 30 seconds.",
+      "translations": {
+        "zh-CN": "支付失败。请在 30 秒后重试。",
+        "zh-TW": "付款失敗。請在 30 秒後重試。",
+        "en": "Payment failed. Retry in 30 seconds.",
+        "ja": "支払いに失敗しました。30 秒後に再試行してください。",
+        "ko": "결제에 실패했습니다. 30초 후 다시 시도하세요.",
+        "id": "Pembayaran gagal. Coba lagi dalam 30 detik.",
+        "fr": "Echec du paiement. Reessayez dans 30 secondes.",
+        "de": "Zahlung fehlgeschlagen. In 30 Sekunden erneut versuchen.",
+        "es": "El pago fallo. Reintenta en 30 segundos.",
+        "ar": "فشلت عملية الدفع. أعد المحاولة بعد 30 ثانية."
+      },
+      "note": "Status plus recovery guidance."
+    }
+  ]
+}
